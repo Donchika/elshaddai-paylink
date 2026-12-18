@@ -1,0 +1,1 @@
+{"description":"Stellar payment-request links for a school or creator: SEP-7 pay URIs plus read-only Horizon verification. No custody, no secret keys.","engines":{"node":">=18"},"name":"elshaddai-paylink","private":true,"scripts":{"start":"node src/server.js","test":"node --test"},"version":"0.1.0"}
